@@ -2,7 +2,7 @@
 
 > 基于 AE2-UEL 源码、融合四个上游开源模组特性的 Forge 1.12.2 附属整合。
 
-这是以 **AE2 Unofficial Extended Life（AE2-UEL）** 为基础，把 **AE2 Auto Pattern Upload、AE2 Favorites（AEF）、AE2 Recent Search** 三个附属模组的功能直接整合进源码形成的增强版。它在保留原版 AE2 工程、网络、存储机制不变的前提下，为合成与存储流程加入更顺手的易用功能。
+这是以 **AE2 Unofficial Extended Life（AE2-UEL）** 为基础，把 **AE2 Auto Pattern Upload、AE2 Favorites（AEF）、AE2 Recent Search** 三个附属模组的功能直接整合进源码形成的增强版，并增加了一些新功能。它在保留原版 AE2 工程、网络、存储机制不变的前提下，为合成与存储流程加入更顺手的易用功能。
 
 ## 功能
 
